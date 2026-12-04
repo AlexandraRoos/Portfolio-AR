@@ -2324,7 +2324,7 @@ body {
 
 /* About block spans the full width beneath the video and LinkedIn row */
 .video-about-block { width:100%; margin:22px 0 0; padding:24px 4px 18px; border-top:1px solid rgba(191,205,232,.82); }
-.video-about-block h2 { max-width:760px; }
+.video-about-block h2 { max-width:760px; margin:0 auto 11px; text-align:center;  }
 .video-about-copy { max-width:760px; font-size:12px; }
 .video-about-block .snapshot-more { margin-top:12px; }
 @media (max-width:760px) { .video-about-block { margin-top:16px; padding:19px 2px 12px; } .video-about-copy { font-size:11px; } }
