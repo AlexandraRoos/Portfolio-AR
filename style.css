@@ -2280,11 +2280,11 @@ body {
     .intro-highlights-grid { align-items:start; }
     .highlights-column { align-self:start; height:fit-content; }
 }
-.video-about-block { margin-top:18px; padding:22px 4px 8px; border-top:1px solid rgba(191,205,232,.82); }
+.video-about-block { margin-top:18px; padding:22px 4px 8px; border-top:1px solid rgba(191,205,232,.82);text-align: center; }
 .video-about-block .section-label { margin-bottom:8px; }
 .video-about-block h2 { margin:0 0 11px; color:var(--navy); font-family:var(--font-heading); font-size:clamp(34px,3.8vw,47px); font-weight:400; line-height:1.04; letter-spacing:-.03em; }
 .video-about-block h2 span { background:linear-gradient(95deg,#4d75c6,#8975cf); -webkit-background-clip:text; background-clip:text; color:transparent; }
-.video-about-copy { max-width:64ch; margin:0; color:#576179; font-size:11px; line-height:1.8; }
+.video-about-copy { max-width:64ch;  margin: 0 auto; color:#576179; font-size:11px; line-height:1.8; }
 .video-about-block .snapshot-more { margin-top:11px; }
 .home-snapshot-heading h2 { font-size:clamp(31px,3.5vw,43px); }
 .home-snapshot-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
